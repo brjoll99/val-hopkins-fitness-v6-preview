@@ -223,7 +223,7 @@ details[open] .faq-ic:after{transform:rotate(0)}
 /* ---------- footer ---------- */
 .site-footer{background:var(--ink);color:#d8cbbb;padding:48px clamp(20px,6.5vw,96px) 32px;font-size:13px}
 .foot-top{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid #faf6f022}
-.foot-top img{width:140px;height:auto;background:var(--paper);padding:8px 10px;border-radius:2px}
+.foot-top img{width:140px;height:auto}
 .foot-top a{border-bottom:1px solid #faf6f040}
 .footlinks{display:flex;gap:22px;flex-wrap:wrap}
 .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:12px}
